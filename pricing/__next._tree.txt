@@ -1,8 +1,8 @@
 :HL["/_next/static/chunks/3ciyrdf0o0b6g.css","style"]
-:HL["/_next/static/chunks/01an3ev37_-14.css","style"]
+:HL["/_next/static/chunks/3ozgkty17tzq4.css","style"]
 :HL["/fonts/inter-latin-opsz-normal.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/fonts/geist-sans-latin-500-normal.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/images/logo-96.webp","image"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"pricing","h":64,"c":"$Q2"}]]
-0:{"b":"eto4Ku78e0P2MawKnZV-T","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"ZsPxdqX7ONVq2RZ67GbZ_","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
