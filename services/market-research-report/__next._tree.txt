@@ -1,8 +1,8 @@
-:HL["/_next/static/chunks/0k2p6cjstm6zv.css","style"]
-:HL["/_next/static/chunks/2udlsqnavmyf5.css","style"]
+:HL["/_next/static/chunks/3ciyrdf0o0b6g.css","style"]
+:HL["/_next/static/chunks/05a40o3s7isgg.css","style"]
 :HL["/fonts/inter-latin-opsz-normal.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/fonts/geist-sans-latin-500-normal.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"market-research-report","s":[]},"h":65632,"c":"$Q3"}]]
 1:[["children",{"s":"services","h":131136,"c":"$Q2"}]]
-0:{"b":"fheK-4UIGIFkFzUJ8ErN2","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
+0:{"b":"KAeT7OIMPqxxMEs9TRp5-","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
