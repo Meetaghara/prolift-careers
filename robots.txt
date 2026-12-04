@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://proliftcareers.com/sitemap.xml
+Sitemap: https://proliftcareers.com/sitemap-index.xml
