@@ -1,8 +1,8 @@
 :HL["/_next/static/chunks/3ciyrdf0o0b6g.css","style"]
-:HL["/_next/static/chunks/3sg-fc8ehzq3r.css","style"]
+:HL["/_next/static/chunks/0qid6zfpadtjo.css","style"]
 :HL["/fonts/inter-latin-opsz-normal.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/fonts/geist-sans-latin-500-normal.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"job-search-support","s":[]},"h":65632,"c":"$Q3"}]]
 1:[["children",{"s":"services","h":131136,"c":"$Q2"}]]
-0:{"b":"_baCAVrwkpQH6ipzUkumH","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
+0:{"b":"2C0KzGdPt9f_tYE9dkUI4","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
